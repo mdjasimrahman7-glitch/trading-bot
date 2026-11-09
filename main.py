@@ -34,6 +34,12 @@ ACCOUNTS = [
         "phone": "1750450182",
         "password": "Alamin143#",
     },   
+     {
+        "name": "Ma",
+        "country_code": "+880",
+        "phone": "1750765852",
+        "password": "Alamin143@",
+    },  
 ]
 
 LOGIN_URL = "https://www.zenquantai.com/#/pages/login/login"
